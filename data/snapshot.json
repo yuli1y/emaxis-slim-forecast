@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-02T23:00:14+09:00",
-  "forecastDate": "2026/12/02",
+  "asOf": "2026-12-03T06:00:13+09:00",
+  "forecastDate": "2026/12/03",
   "fund": {
     "name": "eMAXIS Slim 全世界株式(オール・カントリー)",
     "symbol": "0331418A",
@@ -141,42 +141,43 @@
     "acwi": {
       "symbol": "ACWI",
       "label": "ACWI ETF",
-      "date": "2026-12-01",
-      "value": 152.92999267578125,
-      "previousDate": "2026-11-30",
-      "previousValue": 151.5500030517578,
-      "return": 0.009105836992640226,
+      "date": "2026-12-02",
+      "value": 153.10000610351562,
+      "previousDate": "2026-12-01",
+      "previousValue": 152.92999267578125,
+      "return": 0.0011117075516691166,
       "error": ""
     },
     "usdJpy": {
       "symbol": "JPY=X",
       "label": "USD/JPY",
       "date": "2026-12-02",
-      "value": 161.26199340820312,
+      "value": 160.8489990234375,
       "previousDate": "2026-12-01",
       "previousValue": 159.61099243164062,
-      "return": 0.010343905212353066,
+      "return": 0.007756399311451556,
       "error": ""
     }
   },
   "forecasts": [
     {
       "slot": "06:00",
-      "status": "pending",
-      "message": "2026/12/02 06:00更新後に表示します。",
-      "predictedNav": null,
-      "change": null,
-      "changePct": null,
-      "asOf": null,
+      "status": "ready",
+      "rawPredictedNav": 37346,
+      "biasYen": 114,
+      "predictedNav": 37231,
+      "change": 214,
+      "changePct": 0.005791660688468037,
+      "asOf": "2026-12-03T06:00:13+09:00",
       "drivers": {
-        "acwiReturn": null,
-        "fxReturn": null
+        "acwiReturn": 0.0011117075516691166,
+        "fxReturn": 0.007756399311451556
       }
     },
     {
       "slot": "18:00",
       "status": "pending",
-      "message": "2026/12/02 18:00更新後に表示します。",
+      "message": "2026/12/03 18:00更新後に表示します。",
       "predictedNav": null,
       "change": null,
       "changePct": null,
@@ -189,24 +190,6 @@
   ],
   "accuracy": {
     "forecastHistory": [
-      {
-        "forecastDate": "2026-10-22",
-        "slot": "18:00",
-        "predictedNav": 37797,
-        "predictedAt": "2026-10-22T18:00:12+09:00",
-        "baseNavDate": "2026-10-21",
-        "baseNav": 37858,
-        "rawPredictedNav": 37740,
-        "biasYen": -57,
-        "drivers": {
-          "acwiReturn": 0.004975708665832856,
-          "fxReturn": -0.008043383442669971
-        },
-        "actualNav": 38036,
-        "errorYen": -239,
-        "errorPct": -0.006283520874960564,
-        "evaluatedAt": "2026-10-22T23:00:14+09:00"
-      },
       {
         "forecastDate": "2026-10-23",
         "slot": "06:00",
@@ -1248,6 +1231,20 @@
         "errorYen": 235,
         "errorPct": 0.006348434503066159,
         "evaluatedAt": "2026-12-02T23:00:14+09:00"
+      },
+      {
+        "forecastDate": "2026-12-03",
+        "slot": "06:00",
+        "predictedNav": 37231,
+        "predictedAt": "2026-12-03T06:00:13+09:00",
+        "baseNavDate": "2026-12-02",
+        "baseNav": 37017,
+        "rawPredictedNav": 37346,
+        "biasYen": 114,
+        "drivers": {
+          "acwiReturn": 0.0011117075516691166,
+          "fxReturn": 0.007756399311451556
+        }
       }
     ],
     "summary": {
@@ -1260,10 +1257,10 @@
     }
   },
   "forecastBiases": {
-    "06:00": -52,
-    "18:00": -76
+    "06:00": 114,
+    "18:00": 43
   },
-  "currentSlot": "next",
+  "currentSlot": "06:00",
   "method": "直近の基準価額に、ACWI ETF(米ドル建て)の日次変化率とドル円の日次変化率をそれぞれ乗算して掛けた予想基準価額に、曜日×時刻ごとの過去誤差補正を加えたものです。実際の採用為替、評価タイミング、組入差、ETF固有要因は未調整です。 目安として推計値の±1%程度ずれる可能性があります。",
   "marketErrors": []
 }
