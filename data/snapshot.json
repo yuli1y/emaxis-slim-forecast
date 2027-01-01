@@ -1,5 +1,5 @@
 {
-  "asOf": "2027-01-01T18:00:15+09:00",
+  "asOf": "2027-01-01T23:00:11+09:00",
   "forecastDate": "2027/01/01",
   "fund": {
     "name": "eMAXIS Slim 全世界株式(オール・カントリー)",
@@ -162,30 +162,28 @@
   "forecasts": [
     {
       "slot": "06:00",
-      "status": "ready",
-      "rawPredictedNav": 37094,
-      "biasYen": 6,
-      "predictedNav": 37088,
-      "change": -241,
-      "changePct": -0.006445984709884556,
-      "asOf": "2027-01-01T06:00:18+09:00",
+      "status": "pending",
+      "message": "2027/01/01 06:00更新後に表示します。",
+      "predictedNav": null,
+      "change": null,
+      "changePct": null,
+      "asOf": null,
       "drivers": {
-        "acwiReturn": -0.007806232524879553,
-        "fxReturn": 0.001523947437362283
+        "acwiReturn": null,
+        "fxReturn": null
       }
     },
     {
       "slot": "18:00",
-      "status": "ready",
-      "rawPredictedNav": 37066,
-      "biasYen": -19,
-      "predictedNav": 37085,
-      "change": -244,
-      "changePct": -0.006545886282737889,
-      "asOf": "2027-01-01T18:00:15+09:00",
+      "status": "pending",
+      "message": "2027/01/01 18:00更新後に表示します。",
+      "predictedNav": null,
+      "change": null,
+      "changePct": null,
+      "asOf": null,
       "drivers": {
-        "acwiReturn": -0.007806232524879553,
-        "fxReturn": 0.0007572700176310398
+        "acwiReturn": null,
+        "fxReturn": null
       }
     }
   ],
@@ -1259,9 +1257,9 @@
   },
   "forecastBiases": {
     "06:00": -2,
-    "18:00": -19
+    "18:00": -6
   },
-  "currentSlot": "18:00",
+  "currentSlot": "next",
   "method": "直近の基準価額に、ACWI ETF(米ドル建て)の日次変化率とドル円の日次変化率をそれぞれ乗算して掛けた予想基準価額に、曜日×時刻ごとの過去誤差補正を加えたものです。実際の採用為替、評価タイミング、組入差、ETF固有要因は未調整です。 目安として推計値の±1%程度ずれる可能性があります。",
   "marketErrors": []
 }
